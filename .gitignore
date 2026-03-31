@@ -1,0 +1,104 @@
+# --------------------------------------------
+# Global
+# --------------------------------------------
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# --------------------------------------------
+# Python / Flask Backend
+# --------------------------------------------
+
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+
+# Environment variables
+.env
+.env.* 
+!.env.example
+
+# Flask instance folder
+instance/
+instance/*
+
+# Caches
+*.cache
+.cache/
+pip-wheel-metadata/
+
+# SQLite database
+*.sqlite
+*.sqlite3
+backend/*.sqlite
+backend/*.sqlite3
+
+# Flask migrations (optional: keep if you use Alembic)
+migrations/
+# Uncomment if you *do* want migration scripts to be tracked:
+# !migrations/versions/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+celery.log
+
+# --------------------------------------------
+# Node / Vue.js Frontend
+# --------------------------------------------
+
+# Node modules
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+frontend/.output/
+frontend/.vite/
+
+# Vue / Vite cache
+frontend/.cache/
+frontend/.vite-cache/
+frontend/.nuxt/
+
+# Local env
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# --------------------------------------------
+# VSCode / IDE / Editor
+# --------------------------------------------
+
+.vscode/
+.idea/
+*.code-workspace
+
+# --------------------------------------------
+# OS-specific
+# --------------------------------------------
+
+# Windows
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# MacOS
+.AppleDouble
+.LSOverride
